@@ -1,5 +1,4 @@
-# Optional: a local PostgreSQL for T9.  docker compose up -d
-# DSN: postgresql://shipfast:shipfast@localhost:5433/shipfast
+# Local PostgreSQL for ShipFast T9
 services:
   db:
     image: postgres:16
@@ -7,4 +6,4 @@ services:
       POSTGRES_USER: shipfast
       POSTGRES_PASSWORD: shipfast
       POSTGRES_DB: shipfast
-ports: ["127.0.0.1:5433:5432"]
+    ports: ["127.0.0.1:5433:5432"]
